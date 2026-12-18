@@ -1,17 +1,390 @@
 {
-    "editor.fontSize": 15,
-    "editor.formatOnSave": true,
     "editor.mouseWheelZoom": true,
+    "editor.fontSize": 16,
+    "workbench.editorLargeFileConfirmation": 10000,
+    "files.autoSave": "onWindowChange",
+    "python.analysis.typeCheckingMode": "standard",
+    "python.languageServer": "Pylance",
+    "python.analysis.autoSearchPaths": true,
+    "python.analysis.useLibraryCodeForTypes": true,
+    "editor.suggestSelection": "first",
+    "python.defaultInterpreterPath": "/home/migashane/miniconda3/bin/python",
+    "git.path": "/usr/bin/git",
+    "vim.useCtrlKeys": true,
+    "vim.useSystemClipboard": true,
+    "editor.lineNumbers": "relative",
+    "editor.renderWhitespace": "trailing",
+    "editor.insertSpaces": true,
+    "editor.tabSize": 4,
+    "vim.handleKeys": {
+        "//": " Let VS Code handle these keys",
+        "<C-p>": false,
+        "<C-f>": true,
+        "<Tab>": false,
+        "<S-Tab>": false,
+        "<BS>": false
+    },
+    "vim.sneak": true,
+    "vim.ignorecase": true,
+    "vim.smartcase": true,
+    "vim.easymotion": true,
+    "vim.hlsearch": true,
+    "vim.autoindent": true,
+    "vim.insertModeKeyBindings": [
+        {
+            "before": [
+                "j",
+                "j"
+            ],
+            "after": [
+                "<Esc>"
+            ]
+        }
+    ],
+    "workbench.editor.highlightModifiedTabs": true,
+    "editor.bracketPairColorization.enabled": true,
+    "git.blame.editorDecoration.enabled": true,
+    "workbench.statusBar.visible": true,
+    "editor.bracketPairColorization.independentColorPoolPerBracketType": true,
+    "extensions.experimental.affinity": {
+        "vscodevim.vim": 1
+    },
+    "vim.normalModeKeyBindingsNonRecursive": [
+        {
+            "//": "?? (Shift + / twice): start find and replace",
+            "before": [
+                "?",
+                "?"
+            ],
+            "after": [
+                ":",
+                "%",
+                "s",
+                "/"
+            ]
+        },
+        {
+            "//": "Shift+H: select from cursor to start of line",
+            "before": [
+                "H"
+            ],
+            "after": [
+                "v",
+                "^"
+            ]
+        },
+        {
+            "//": "Shift+L: select from cursor to end of line (excluding newline only)",
+            "before": [
+                "L"
+            ],
+            "after": [
+                "v",
+                "$"
+            ]
+        },
+        {
+            "//": "Destructive ops: delete/change without yanking/copying",
+            "before": [
+                "d"
+            ],
+            "after": [
+                "\"",
+                "_",
+                "d"
+            ]
+        },
+        {
+            "before": [
+                "D"
+            ],
+            "after": [
+                "\"",
+                "_",
+                "D"
+            ]
+        },
+        {
+            "before": [
+                "x"
+            ],
+            "after": [
+                "\"",
+                "_",
+                "x"
+            ]
+        },
+        {
+            "before": [
+                "X"
+            ],
+            "after": [
+                "\"",
+                "_",
+                "X"
+            ]
+        },
+        {
+            "before": [
+                "c"
+            ],
+            "after": [
+                "\"",
+                "_",
+                "c"
+            ]
+        },
+        {
+            "before": [
+                "C"
+            ],
+            "after": [
+                "\"",
+                "_",
+                "C"
+            ]
+        },
+        {
+            "before": [
+                "s"
+            ],
+            "after": [
+                "\"",
+                "_",
+                "s"
+            ]
+        },
+        {
+            "before": [
+                "S"
+            ],
+            "after": [
+                "\"",
+                "_",
+                "S"
+            ]
+        },
+        {
+            "//": "Replace without yanking/copying",
+            "before": [
+                "r"
+            ],
+            "after": [
+                "\"",
+                "_",
+                "r"
+            ]
+        },
+        {
+            "before": [
+                "R"
+            ],
+            "after": [
+                "\"",
+                "_",
+                "R"
+            ]
+        },
+        {
+            "//": "Next / previous editor tab",
+            "before": [
+                "g",
+                "t"
+            ],
+            "commands": [
+                "workbench.action.nextEditor"
+            ]
+        },
+        {
+            "before": [
+                "g",
+                "T"
+            ],
+            "commands": [
+                "workbench.action.previousEditor"
+            ]
+        },
+        {
+            "//": "Ctrl+F: search word under cursor, then use n/N to navigate",
+            "before": [
+                "<C-f>"
+            ],
+            "after": [
+                "*"
+            ]
+        },
+        {
+            "//": "Tab / Shift+Tab in Normal mode: indent / outdent line",
+            "before": [
+                "<Tab>"
+            ],
+            "commands": [
+                "editor.action.indentLines"
+            ]
+        },
+        {
+            "before": [
+                "<S-Tab>"
+            ],
+            "commands": [
+                "editor.action.outdentLines"
+            ]
+        },
+        {
+            "//": "Backspace in Normal mode: delete char under cursor",
+            "before": [
+                "<BS>"
+            ],
+            "after": [
+                "x"
+            ]
+        },
+        {
+            "//": "T: toggle case of word under cursor",
+            "before": [
+                "T"
+            ],
+            "after": [
+                "g",
+                "~",
+                "i",
+                "w"
+            ]
+        }
+    ],
+    "vim.visualModeKeyBindingsNonRecursive": [
+        {
+            "//": "While selecting: Shift+H shrinks selection by 1 to the left",
+            "before": [
+                "H"
+            ],
+            "after": [
+                "h"
+            ]
+        },
+        {
+            "//": "While selecting: Shift+L expands selection right by 1",
+            "before": [
+                "L"
+            ],
+            "after": [
+                "l"
+            ]
+        },
+        {
+            "//": "While selecting: l jumps to end of line and enters insert mode",
+            "before": [
+                "l"
+            ],
+            "after": [
+                "<Esc>",
+                "$",
+                "a"
+            ]
+        },
+        {
+            "//": "h: start of line (first non-blank) from anywhere in the line, insert mode",
+            "before": [
+                "h"
+            ],
+            "after": [
+                "<Esc>",
+                "^",
+                "i"
+            ]
+        },
+        {
+            "//": "Tab / Shift+Tab in Visual mode: indent / outdent selection",
+            "before": [
+                "<Tab>"
+            ],
+            "commands": [
+                "editor.action.indentLines"
+            ]
+        },
+        {
+            "before": [
+                "<S-Tab>"
+            ],
+            "commands": [
+                "editor.action.outdentLines"
+            ]
+        },
+        {
+            "//": "Backspace in Visual mode: delete selection",
+            "before": [
+                "<BS>"
+            ],
+            "after": [
+                "x"
+            ]
+        },
+        {
+            "//": "Destructive ops: delete/change without yanking/copying",
+            "before": [
+                "d"
+            ],
+            "after": [
+                "\"",
+                "_",
+                "d"
+            ]
+        },
+        {
+            "before": [
+                "x"
+            ],
+            "after": [
+                "\"",
+                "_",
+                "x"
+            ]
+        },
+        {
+            "before": [
+                "c"
+            ],
+            "after": [
+                "\"",
+                "_",
+                "c"
+            ]
+        },
+        {
+            "before": [
+                "s"
+            ],
+            "after": [
+                "\"",
+                "_",
+                "s"
+            ]
+        },
+        {
+            "//": "Destructive ops: delete/change without yanking/copying",
+            "before": [
+                "p"
+            ],
+            "after": [
+                "\"",
+                "_",
+                "d",
+                "P"
+            ]
+        }
+    ],
+    "workbench.colorTheme": "Visual Studio Dark",
+    "terminal.integrated.enableMultiLinePasteWarning": "never",
+    "editor.formatOnSave": true,
     "editor.aiStats.enabled": true,
     "editor.autoClosingBrackets": "always",
-    "files.autoSave": "afterDelay",
+    "editor.cursorSurroundingLines": 8,
     "git.openRepositoryInParentFolders": "never",
-    "python.formatting.provider": "black",
-    "python.formatting.blackPath": "black",
     "[python]": {
-        "editor.defaultFormatter": "ms-python.python",
+        "editor.defaultFormatter": "ms-python.black-formatter",
         "editor.formatOnSave": true
     },
     "security.workspace.trust.untrustedFiles": "open",
-    "terminal.integrated.allowChords": false
+    "terminal.integrated.allowChords": false,
+    "explorer.confirmDelete": false
 }
